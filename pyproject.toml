@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "docvault"
+version = "1.2.0"
+description = "Personal knowledge base and document management system"
+requires-python = ">=3.10"
+
+[project.scripts]
+docvault = "docvault.cli.main:cli"
+dv = "docvault.cli.main:cli"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
