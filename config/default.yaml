@@ -1,0 +1,8 @@
+vault_path: "."
+db_name: "vault.db"
+index_dir: ".vault_index"
+default_doc_type: "note"
+auto_save: true
+max_versions: 50
+search_results_limit: 20
+date_format: "%Y-%m-%d %H:%M"
