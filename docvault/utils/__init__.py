@@ -1,3 +1,4 @@
 # 14:28+0530:fix tag deduplication in service layer
 # 38:41+0530:handle empty content in word count
 # 05:17+0530:improve slug generation for unicode titles
+# 22:41+0530:better error messages in import
