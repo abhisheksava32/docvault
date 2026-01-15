@@ -5,3 +5,4 @@
 # 55:18+0530:optimize search index rebuild
 # 38:42+0530:tweak csv export quoting
 # 22:07+0530:handle missing fields in from_dict
+# 15:22+0530:fix version ordering edge case
