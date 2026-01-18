@@ -6,3 +6,4 @@
 # 38:42+0530:tweak csv export quoting
 # 22:07+0530:handle missing fields in from_dict
 # 15:22+0530:fix version ordering edge case
+# 42:55+0530:improve reading time calculation
