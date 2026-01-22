@@ -7,3 +7,4 @@
 # 22:07+0530:handle missing fields in from_dict
 # 15:22+0530:fix version ordering edge case
 # 42:55+0530:improve reading time calculation
+# 33:09+0530:cache compiled regex in text utils
