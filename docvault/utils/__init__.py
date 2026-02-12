@@ -13,3 +13,4 @@
 # 15:42+0530:fix content hash for empty docs
 # 28:33+0530:better time_ago for edge cases
 # 42:18+0530:tweak auto-tagger patterns
+# 18:55+0530:improve html template styling
