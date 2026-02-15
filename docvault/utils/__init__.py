@@ -14,3 +14,4 @@
 # 28:33+0530:better time_ago for edge cases
 # 42:18+0530:tweak auto-tagger patterns
 # 18:55+0530:improve html template styling
+# 33:22+0530:add folder path validation
