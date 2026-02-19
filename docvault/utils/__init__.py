@@ -15,3 +15,4 @@
 # 42:18+0530:tweak auto-tagger patterns
 # 18:55+0530:improve html template styling
 # 33:22+0530:add folder path validation
+# 44:11+0530:fix link extraction for nested brackets
