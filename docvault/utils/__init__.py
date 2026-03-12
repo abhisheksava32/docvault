@@ -21,3 +21,4 @@
 # 22:41+0530:handle concurrent backup creation
 # 33:09+0530:fix whitespace normalization edge case
 # 47:28+0530:update keyword extraction stop words
+# 21:53+0530:add archive status filter to cli
