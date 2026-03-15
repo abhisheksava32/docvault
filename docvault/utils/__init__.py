@@ -22,3 +22,4 @@
 # 33:09+0530:fix whitespace normalization edge case
 # 47:28+0530:update keyword extraction stop words
 # 21:53+0530:add archive status filter to cli
+# 08:36+0530:fix zip export manifest encoding
