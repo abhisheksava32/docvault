@@ -25,3 +25,4 @@
 # 08:36+0530:fix zip export manifest encoding
 # 42:11+0530:improve diff calculation accuracy
 # 55:47+0530:better plugin error isolation
+# 30:22+0530:fix date bucket for year boundary
