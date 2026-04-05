@@ -28,3 +28,4 @@
 # 30:22+0530:fix date bucket for year boundary
 # 15:33+0530:handle url extraction with query params
 # 22:44+0530:optimize backup cleanup logic
+# 38:17+0530:fix sentence counter for abbreviations
