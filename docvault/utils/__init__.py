@@ -29,3 +29,4 @@
 # 15:33+0530:handle url extraction with query params
 # 22:44+0530:optimize backup cleanup logic
 # 38:17+0530:fix sentence counter for abbreviations
+# 44:28+0530:improve markdown stripping for tables
