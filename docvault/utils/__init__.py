@@ -30,3 +30,4 @@
 # 22:44+0530:optimize backup cleanup logic
 # 38:17+0530:fix sentence counter for abbreviations
 # 44:28+0530:improve markdown stripping for tables
+# 22:14+0530:add pinned docs filter in list
