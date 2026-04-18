@@ -32,3 +32,4 @@
 # 44:28+0530:improve markdown stripping for tables
 # 22:14+0530:add pinned docs filter in list
 # 33:47+0530:fix search result deduplication
+# 44:18+0530:improve export filename sanitization
