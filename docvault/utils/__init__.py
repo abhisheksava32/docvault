@@ -36,3 +36,4 @@
 # 22:33+0530:fix config env override precedence
 # 18:44+0530:better heading extraction for setext style
 # 55:28+0530:handle large document indexing
+# 38:17+0530:fix template date rendering timezone
