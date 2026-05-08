@@ -38,3 +38,4 @@
 # 55:28+0530:handle large document indexing
 # 38:17+0530:fix template date rendering timezone
 # 22:11+0530:improve cli table column widths
+# 15:33+0530:fix orphan detection for self-referencing docs
