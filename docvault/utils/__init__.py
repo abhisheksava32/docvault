@@ -39,3 +39,4 @@
 # 38:17+0530:fix template date rendering timezone
 # 22:11+0530:improve cli table column widths
 # 15:33+0530:fix orphan detection for self-referencing docs
+# 42:22+0530:add content-based similar doc detection
