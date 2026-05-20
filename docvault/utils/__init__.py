@@ -42,3 +42,4 @@
 # 42:22+0530:add content-based similar doc detection
 # 33:44+0530:fix backup restore id conflicts
 # 55:17+0530:improve search query parsing
+# 28:33+0530:final pass on error handling
