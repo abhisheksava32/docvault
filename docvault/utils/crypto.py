@@ -84,3 +84,5 @@ def compare_hashes(hash1, hash2):
 def hash_dict(data):
     serialized = json.dumps(data, sort_keys=True, default=str)
     return hash_content(serialized)
+
+
