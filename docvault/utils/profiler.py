@@ -111,3 +111,47 @@ def get_profiler():
 
 def profile(name):
     return _global_profiler.time_it(name)
+
+
+def benchmark(fn, iterations=100, warmup=5):
+    for _ in range(warmup):
+        fn()
+
+    times = []
+    for _ in range(iterations):
+        start = time.time()
+        fn()
+        elapsed = (time.time() - start) * 1000
+        times.append(elapsed)
+
+    sorted_t = sorted(times)
+    n = len(sorted_t)
+    return {
+        "iterations": iterations,
+        "total_ms": round(sum(sorted_t), 2),
+        "avg_ms": round(sum(sorted_t) / n, 2),
+        "min_ms": round(sorted_t[0], 4),
+        "max_ms": round(sorted_t[-1], 2),
+        "median_ms": round(sorted_t[n // 2], 4),
+        "p95_ms": round(sorted_t[int(n * 0.95)], 4) if n >= 20 else None,
+        "p99_ms": round(sorted_t[int(n * 0.99)], 4) if n >= 100 else None,
+        "std_dev_ms": round(
+            (sum((t - sum(sorted_t) / n) ** 2 for t in sorted_t) / n) ** 0.5, 4
+        ),
+    }
+
+
+def compare_benchmarks(fns, iterations=100):
+    results = {}
+    for name, fn in fns.items():
+        results[name] = benchmark(fn, iterations)
+
+    fastest = min(results.items(), key=lambda x: x[1]["avg_ms"])
+    for name, data in results.items():
+        data["relative"] = round(data["avg_ms"] / fastest[1]["avg_ms"], 2)
+
+    return {
+        "results": results,
+        "fastest": fastest[0],
+        "iterations": iterations,
+    }
